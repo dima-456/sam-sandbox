@@ -7,6 +7,10 @@ h1 {
     font-size: 2.5rem;
 }
 
+.tbig {
+    font-size:4rem;
+}
+
 section {
     margin: 0 auto;
     max-width: 600px;
